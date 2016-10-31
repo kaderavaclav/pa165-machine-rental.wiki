@@ -1,0 +1,1 @@
+![UseCase](https://github.com/kaderavaclav/pa165-machine-rental/raw/dev/diagrams/MachineRentalUseCase.png)
