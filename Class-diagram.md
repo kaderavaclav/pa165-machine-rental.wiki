@@ -1,0 +1,1 @@
+![Class diagram ](https://github.com/kaderavaclav/pa165-machine-rental/raw/dev/diagrams/MachineRentalClassDiagram.png)
